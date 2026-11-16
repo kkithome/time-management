@@ -1,10 +1,10 @@
 export const WORKSHOP = {
-  title: "Perkins Steak Night",
+  title: "Chapin Charcuterie Night",
   description:
-    "Come prepare and enjoy a steak dinner with potatoes and vegetables!",
-  location: "Perkins First Floor Lounge",
-  start: "20261114T180000",
-  end: "20261114T193000",
+    "Enjoy charcuterie while writing letters to people you’re thankful for!",
+  location: "Chapin 129",
+  start: "20261117T190000",
+  end: "20261117T200000",
   timezone: "America/New_York",
 };
 

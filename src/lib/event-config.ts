@@ -1,1 +1,1 @@
-export const EVENT_TITLE = "steak-night";
+export const EVENT_TITLE = "chapin-charcuterie";
